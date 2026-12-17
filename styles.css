@@ -1,2 +1,30 @@
 
 /* Your CSS Code here. */
+
+th {
+	text-align: left;
+}
+
+td {
+	text-align: right;
+}
+
+thead tr{
+	background: #C0504D;
+	color: #ffffff;
+}
+
+tbody tr:first-child {
+	background: #D99694;
+	color: white;
+}
+
+tbody tr:nth-child(2) {
+	background: #F2DCDB;
+	color: #000000;
+}
+
+tbody tr:last-child {
+	background: #D9D9D9;
+	color: #000000;
+}
